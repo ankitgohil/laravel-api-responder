@@ -3,10 +3,10 @@
 [![Latest Version on Packagist](https://img.shields.io/packagist/v/ankitgohil/laravel-api-responder.svg?style=flat-square)](https://packagist.org/packages/ankitgohil/laravel-api-responder)
 [![Tests](https://github.com/ankitgohil/laravel-api-responder/actions/workflows/tests.yml/badge.svg)](https://github.com/ankitgohil/laravel-api-responder/actions/workflows/tests.yml)
 [![PHP Version](https://img.shields.io/badge/PHP-8.2%2B-777BB4?style=flat-square&logo=php&logoColor=white)](https://www.php.net/)
-[![Laravel](https://img.shields.io/badge/Laravel-11%20%7C%2012%20%7C%2013-FF2D20?style=flat-square&logo=laravel&logoColor=white)](https://laravel.com/)
+[![Laravel](https://img.shields.io/badge/Laravel-12%20%7C%2013-FF2D20?style=flat-square&logo=laravel&logoColor=white)](https://laravel.com/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg?style=flat-square)](LICENSE)
 
-A clean, fluent, and configurable JSON API responder package for **Laravel 11, 12, and 13** (PHP 8.2+). Standardize success, error, validation, pagination, and exception responses across your entire API with zero boilerplate.
+A clean, fluent, and configurable JSON API responder package for **Laravel 12 and 13** (PHP 8.2+). Standardize success, error, validation, pagination, and exception responses across your entire API with zero boilerplate.
 
 ## Features
 
